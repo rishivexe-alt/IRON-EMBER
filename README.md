@@ -4,8 +4,6 @@ A pixel-art platform game. You are Wick, a sprite made of living flame, and four
 
 **Play it: https://rishivexe-alt.github.io/IRON-EMBER/**
 
-Or open `index.html` in Chrome. There is nothing to install or build. It is an original game: the characters, stages, art, sounds and music were all made for it, and everything is drawn and synthesized in code.
-
 ## Controls
 
 | Action | Keyboard | Touch | Gamepad |
