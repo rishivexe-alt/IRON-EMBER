@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>IRON EMBER</title>
+<meta name="claude:search" content="A pixel-art platform game. A sprite made of living flame runs, jumps, wall-climbs and dashes through twelve stages in four worlds, finds hidden runes, buys upgrades and fights four bosses. Original retro side-scrolling platformer.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage" aria-label="IRON EMBER game">
+  <canvas id="view" aria-label="Stage"></canvas>
+  <div id="hud" hidden>
+    <div id="tl"><div id="hearts" role="img"></div><div id="hrunes"></div></div>
+    <div id="tr"><span id="spk"><i></i><b id="sparkN">0</b></span><b id="timeN">0:00.0</b><button id="pauseB" type="button" data-act="pause" aria-label="Pause">II</button></div>
+    <div id="bossbar" hidden><b></b><span class="bar"><i></i></span></div>
+    <p id="sign" hidden></p>
+  </div>
+  <div id="pads" hidden><button type="button" data-pad="dash" class="go">Dash</button><button type="button" data-pad="jump">Jump</button></div>
+  <div id="shout" aria-live="polite"></div>
+  <div id="stick" hidden><i></i></div>
+  <div id="panel" hidden></div>
+  <div id="award" role="status" hidden></div>
+</main>
+<script src="js/core.js"></script>
+<script src="js/boss.js"></script>
+<script src="js/sim.js"></script>
+<script src="js/stages.js"></script>
+<script src="js/demo.js"></script>
+<script src="js/art.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/render.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/input.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
